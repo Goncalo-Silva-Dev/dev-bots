@@ -68,9 +68,14 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
-   "https://news.ycombinator.com/item?id=50777628",
+   "https://news.ycombinator.com/item?id=50779419",
+   "https://news.ycombinator.com/item?id=50778049",
+   "https://news.ycombinator.com/item?id=50776982",
+   "https://news.ycombinator.com/item?id=50775795",
    "https://news.ycombinator.com/item?id=50775641",
    "https://news.ycombinator.com/item?id=50774578",
+   "https://news.ycombinator.com/item?id=50761662",
+   "https://news.ycombinator.com/item?id=50777628",
    "https://news.ycombinator.com/item?id=50772977",
    "https://news.ycombinator.com/item?id=50772169",
    "https://news.ycombinator.com/item?id=50771319",
@@ -1616,6 +1621,8 @@
    "https://openai.com/index/hsp-gruppe"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=50778976",
+   "https://news.ycombinator.com/item?id=50777949",
    "https://news.ycombinator.com/item?id=50773686",
    "https://news.ycombinator.com/item?id=50764475",
    "https://news.ycombinator.com/item?id=50762585",
@@ -1716,6 +1723,10 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1156449",
+   "https://pplware.sapo.pt/?p=1156739",
+   "https://pplware.sapo.pt/?p=1156748",
+   "https://pplware.sapo.pt/?p=1156753",
    "https://pplware.sapo.pt/?p=1156729",
    "https://pplware.sapo.pt/?p=1156720",
    "https://pplware.sapo.pt/?p=1156706",
@@ -2011,13 +2022,12 @@
    "https://pplware.sapo.pt/?p=1153412",
    "https://pplware.sapo.pt/?p=1153319",
    "https://pplware.sapo.pt/?p=1153463",
-   "https://pplware.sapo.pt/?p=1153454",
-   "https://pplware.sapo.pt/?p=1153013",
-   "https://pplware.sapo.pt/?p=1153419",
-   "https://pplware.sapo.pt/?p=1153325",
-   "https://pplware.sapo.pt/?p=1153307"
+   "https://pplware.sapo.pt/?p=1153454"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/samsung-garante-atualizacoes-para-estes-galaxy-ate-2033-ve-se-o-teu-esta-na-lista/",
+   "https://4gnews.pt/dyson-w1-pencilwash-review/",
+   "https://4gnews.pt/epic-games-store-oferece-jogo-gratis-para-android-e-ios-ate-a-proxima-quinta-feira-10/",
    "https://4gnews.pt/carteira-europeia-de-identidade-digital-esta-a-chegar-a-portugal-e-ha-uma-grande-novidade/",
    "https://4gnews.pt/por-menos-de-28-este-adaptador-livra-te-de-ligar-o-telemovel-ao-carro-por-cabo/",
    "https://4gnews.pt/seguranca-social-nova-regra-obrigatoria-entra-em-vigor-ja-em-janeiro-de-2027/",
@@ -2314,10 +2324,7 @@
    "https://4gnews.pt/black-friday-xiaomi-este-poco-tem-uma-bateria-gigante-e-por-menos-de-300/",
    "https://4gnews.pt/eletricidade-falha-a-23-e-24-de-novembro-em-portugal-ve-locais-e-horarios/",
    "https://4gnews.pt/renault-clio-vi-eco-g-ensaio/",
-   "https://4gnews.pt/lidl-lanca-coluna-bluetooth-retro-por-39-99-na-amazon-ha-uma-opcao-mais-barata/",
-   "https://4gnews.pt/arrependido-de-uma-compra-online-tens-14-dias-para-devolver-sem-dar-explicacoes/",
-   "https://4gnews.pt/torreense-x-benfica-onde-ver-o-jogo-da-taca-de-portugal/",
-   "https://4gnews.pt/google-keep-recebe-finalmente-a-funcionalidade-que-mais-falta-fazia-aos-utilizadores/"
+   "https://4gnews.pt/lidl-lanca-coluna-bluetooth-retro-por-39-99-na-amazon-ha-uma-opcao-mais-barata/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217156",
@@ -2337,7 +2344,6 @@
   ]
  },
  "ordem_geral": [
-  8,
   14,
   25,
   21,
@@ -2349,7 +2355,7 @@
   4,
   29
  ],
- "ultima_dica_geral": "2026-12-05",
+ "ultima_dica_geral": "2026-12-06",
  "ordem_ai": [
   0,
   1,
