@@ -1,6 +1,7 @@
 {
  "vistos": {
   "https://www.freecodecamp.org/news/rss/": [
+   "6b23095a5001b2ba89367ac6",
    "6b22b92c6568701749794ad4",
    "6b21921bbf48f6d0600fc926",
    "6b208df72dc25ad043ca9864",
@@ -58,6 +59,7 @@
    "6aea10a0338bcff0a27d3b67"
   ],
   "https://www.classcentral.com/report/feed/": [
+   "https://www.classcentral.com/report/?p=102564",
    "https://www.classcentral.com/report/?p=102484",
    "https://www.classcentral.com/report/?p=84167",
    "https://www.classcentral.com/report/?p=102493",
@@ -82,10 +84,15 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=50928210",
+   "https://news.ycombinator.com/item?id=50927980",
    "https://news.ycombinator.com/item?id=50927814",
+   "https://news.ycombinator.com/item?id=50926931",
+   "https://news.ycombinator.com/item?id=50925298",
    "https://news.ycombinator.com/item?id=50925154",
    "https://news.ycombinator.com/item?id=50924548",
    "https://news.ycombinator.com/item?id=50924202",
+   "https://news.ycombinator.com/item?id=50923985",
    "https://news.ycombinator.com/item?id=50921804",
    "https://news.ycombinator.com/item?id=50921788",
    "https://news.ycombinator.com/item?id=50921547",
@@ -376,12 +383,7 @@
    "https://news.ycombinator.com/item?id=50557661",
    "https://news.ycombinator.com/item?id=50547048",
    "https://news.ycombinator.com/item?id=50562262",
-   "https://news.ycombinator.com/item?id=50560822",
-   "https://news.ycombinator.com/item?id=50556533",
-   "https://news.ycombinator.com/item?id=50556287",
-   "https://news.ycombinator.com/item?id=50554045",
-   "https://news.ycombinator.com/item?id=50552424",
-   "https://news.ycombinator.com/item?id=50548021"
+   "https://news.ycombinator.com/item?id=50560822"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
@@ -1767,6 +1769,21 @@
    "https://openai.com/index/strengthening-democratic-oversight-in-national-security"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=50927814",
+   "https://news.ycombinator.com/item?id=50927560",
+   "https://news.ycombinator.com/item?id=50922254",
+   "https://news.ycombinator.com/item?id=50921838",
+   "https://news.ycombinator.com/item?id=50921804",
+   "https://news.ycombinator.com/item?id=50921788",
+   "https://news.ycombinator.com/item?id=50921426",
+   "https://news.ycombinator.com/item?id=50917761",
+   "https://news.ycombinator.com/item?id=50914441",
+   "https://news.ycombinator.com/item?id=50911359",
+   "https://news.ycombinator.com/item?id=50905666",
+   "https://news.ycombinator.com/item?id=50899404",
+   "https://news.ycombinator.com/item?id=50899093",
+   "https://news.ycombinator.com/item?id=50894420",
+   "https://news.ycombinator.com/item?id=50891904",
    "https://news.ycombinator.com/item?id=50890747",
    "https://news.ycombinator.com/item?id=50883914",
    "https://news.ycombinator.com/item?id=50879862",
