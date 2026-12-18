@@ -86,6 +86,10 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=50950460",
+   "https://news.ycombinator.com/item?id=50947421",
+   "https://news.ycombinator.com/item?id=50947153",
+   "https://news.ycombinator.com/item?id=50944080",
    "https://news.ycombinator.com/item?id=50942394",
    "https://news.ycombinator.com/item?id=50942178",
    "https://news.ycombinator.com/item?id=50940325",
@@ -95,11 +99,12 @@
    "https://news.ycombinator.com/item?id=50936183",
    "https://news.ycombinator.com/item?id=50936177",
    "https://news.ycombinator.com/item?id=50934614",
-   "https://news.ycombinator.com/item?id=50931374",
+   "https://news.ycombinator.com/item?id=50931799",
    "https://news.ycombinator.com/item?id=50930817",
-   "https://news.ycombinator.com/item?id=50928360",
    "https://news.ycombinator.com/item?id=50925154",
    "https://news.ycombinator.com/item?id=50924121",
+   "https://news.ycombinator.com/item?id=50931374",
+   "https://news.ycombinator.com/item?id=50928360",
    "https://news.ycombinator.com/item?id=50933107",
    "https://news.ycombinator.com/item?id=50937919",
    "https://news.ycombinator.com/item?id=50928210",
@@ -380,14 +385,10 @@
    "https://news.ycombinator.com/item?id=50577265",
    "https://news.ycombinator.com/item?id=50576232",
    "https://news.ycombinator.com/item?id=50576012",
-   "https://news.ycombinator.com/item?id=50574383",
-   "https://news.ycombinator.com/item?id=50581084",
-   "https://news.ycombinator.com/item?id=50526023",
-   "https://news.ycombinator.com/item?id=50572503",
-   "https://news.ycombinator.com/item?id=50572355",
-   "https://news.ycombinator.com/item?id=50572348"
+   "https://news.ycombinator.com/item?id=50574383"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
+   "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
    "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
@@ -686,10 +687,14 @@
    "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
    "https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/",
    "https://arstechnica.com/gadgets/2026/11/hundreds-of-streaming-services-and-nothing-to-watch/",
-   "https://arstechnica.com/features/2026/11/review-apples-m6-imac-is-pricey-but-its-still-a-good-choice-for-a-clean-desk/",
-   "https://arstechnica.com/tech-policy/2026/11/t-mobile-illegally-imposed-50-gb-cap-on-low-income-home-internet-plan-ny-says/"
+   "https://arstechnica.com/features/2026/11/review-apples-m6-imac-is-pricey-but-its-still-a-good-choice-for-a-clean-desk/"
   ],
   "https://www.theverge.com/rss/index.xml": [
+   "https://www.theverge.com/?p=1058487",
+   "https://www.theverge.com/?p=1059029",
+   "https://www.theverge.com/?p=1057095",
+   "https://www.theverge.com/?p=1057518",
+   "https://www.theverge.com/?p=1059006",
    "https://www.theverge.com/?p=1058774",
    "https://www.theverge.com/?p=1058863",
    "https://www.theverge.com/?p=1058720",
@@ -984,14 +989,10 @@
    "https://www.theverge.com/?p=1038010",
    "https://www.theverge.com/?p=1037951",
    "https://www.theverge.com/?p=1037042",
-   "https://www.theverge.com/?p=1037902",
-   "https://www.theverge.com/?p=1037848",
-   "https://www.theverge.com/?p=1037448",
-   "https://www.theverge.com/?p=1037151",
-   "https://www.theverge.com/?p=1037134",
-   "https://www.theverge.com/?p=1035722"
+   "https://www.theverge.com/?p=1037902"
   ],
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": [
+   "https://www.theverge.com/?p=1059029",
    "https://www.theverge.com/?p=1058774",
    "https://www.theverge.com/?p=1058656",
    "https://www.theverge.com/?p=1058449",
@@ -1174,6 +1175,7 @@
   ],
   "https://huggingface.co/blog/feed.xml": [
    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "https://huggingface.co/blog/qwen4-harness-adapters",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -1471,8 +1473,7 @@
    "https://huggingface.co/blog/claude-and-mcp",
    "https://huggingface.co/blog/kernel-builder",
    "https://huggingface.co/blog/mcp-for-research",
-   "https://huggingface.co/blog/project-numina/kimina-prover-rl",
-   "https://huggingface.co/blog/Arm/executorch-0-dot-7"
+   "https://huggingface.co/blog/project-numina/kimina-prover-rl"
   ],
   "https://openai.com/news/rss.xml": [
    "https://openai.com/index/global-post-election-report",
@@ -1777,7 +1778,9 @@
    "https://openai.com/index/replit"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=50948647",
    "https://news.ycombinator.com/item?id=50938868",
+   "https://news.ycombinator.com/item?id=50935626",
    "https://news.ycombinator.com/item?id=50927814",
    "https://news.ycombinator.com/item?id=50927560",
    "https://news.ycombinator.com/item?id=50924467",
@@ -1921,6 +1924,18 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1158833",
+   "https://pplware.sapo.pt/?p=1158807",
+   "https://pplware.sapo.pt/?p=1158782",
+   "https://pplware.sapo.pt/?p=1158760",
+   "https://pplware.sapo.pt/?p=1158746",
+   "https://pplware.sapo.pt/?p=1158732",
+   "https://pplware.sapo.pt/?p=1157971",
+   "https://pplware.sapo.pt/?p=1158753",
+   "https://pplware.sapo.pt/?p=1158728",
+   "https://pplware.sapo.pt/?p=1158750",
+   "https://pplware.sapo.pt/?p=1158725",
+   "https://pplware.sapo.pt/?p=1158658",
    "https://pplware.sapo.pt/?p=1158735",
    "https://pplware.sapo.pt/?p=1158522",
    "https://pplware.sapo.pt/?p=1158578",
@@ -2208,21 +2223,19 @@
    "https://pplware.sapo.pt/?p=1153611",
    "https://pplware.sapo.pt/?p=1154934",
    "https://pplware.sapo.pt/?p=1154920",
-   "https://pplware.sapo.pt/?p=1154906",
-   "https://pplware.sapo.pt/?p=1154902",
-   "https://pplware.sapo.pt/?p=1154798",
-   "https://pplware.sapo.pt/?p=1154893",
-   "https://pplware.sapo.pt/?p=1154889",
-   "https://pplware.sapo.pt/?p=1154878",
-   "https://pplware.sapo.pt/?p=1154848",
-   "https://pplware.sapo.pt/?p=1154830",
-   "https://pplware.sapo.pt/?p=1154816",
-   "https://pplware.sapo.pt/?p=1154818",
-   "https://pplware.sapo.pt/?p=1154821",
-   "https://pplware.sapo.pt/?p=1154811",
-   "https://pplware.sapo.pt/?p=1154585"
+   "https://pplware.sapo.pt/?p=1154906"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/samsung-galaxy-a38-surge-em-imagens-e-revela-uma-surpresa-nas-camaras/",
+   "https://4gnews.pt/xiaomi-novo-tablet-acessivel-ja-e-oficial-e-pode-chegar-a-portugal/",
+   "https://4gnews.pt/por-menos-de-10-este-conjunto-de-ferramentas-da-action-faz-falta-em-qualquer-casa/",
+   "https://4gnews.pt/digi-da-a-melhor-noticia-aos-clientes-para-2027/",
+   "https://4gnews.pt/bimby-sofre-ataque-em-portugal-o-que-esta-em-risco/",
+   "https://4gnews.pt/tesla-abre-mais-um-supercharger-em-portugal-o-segundo-esta-semana/",
+   "https://4gnews.pt/combustiveis-descem-e-ha-poupanca-na-carteira-dos-portugueses/",
+   "https://4gnews.pt/o-novo-filme-da-marvel-que-esta-a-encantar-os-portugueses-n1-nos-cinemas/",
+   "https://4gnews.pt/a-microsoft-vai-finalmente-resolver-um-problema-antigo-que-irrita-todos-no-windows/",
+   "https://4gnews.pt/tesla-deixa-aviso-serio-a-muitos-clientes-em-portugal/",
    "https://4gnews.pt/nova-berlina-eletrica-da-xiaomi-e-avistada-nas-ruas-com-uma-novidade-nas-rodas-traseiras/",
    "https://4gnews.pt/ps5-estes-jogos-estao-com-descontos-de-natal-que-nao-vais-querer-perder/",
    "https://4gnews.pt/nestas-plataformas-de-streaming-podes-ver-filmes-de-natal-completamente-gratis/",
@@ -2512,17 +2525,7 @@
    "https://4gnews.pt/apple-escolheu-os-melhores-jogos-e-apps-de-2026-para-iphone-ipad-e-mac/",
    "https://4gnews.pt/meta-leva-a-integracao-do-instagram-no-facebook-dating-a-um-outro-nivel/",
    "https://4gnews.pt/3-telemoveis-galaxy-da-samsung-em-desconto-que-valem-a-pena-oferecer-neste-natal/",
-   "https://4gnews.pt/braun-serie-5-natal/",
-   "https://4gnews.pt/esta-burla-esta-a-fazer-mais-vitimas-em-portugal-e-pode-esvaziar-a-tua-conta/",
-   "https://4gnews.pt/xiaomi-nova-maquina-lava-e-seca-roupa-em-apenas-40-minutos-com-um-truque/",
-   "https://4gnews.pt/o-erro-comum-com-os-taloes-de-natal-que-pode-barrar-a-tua-garantia-em-2027/",
-   "https://4gnews.pt/samsung-galaxy-s25-fica-315-mais-barato-na-powerplanet/",
-   "https://4gnews.pt/google-anuncia-nova-protecao-no-android-para-travar-burlas-por-telefone/",
-   "https://4gnews.pt/feriados-e-pontes-2027-como-descansar-mais-dias-sem-tirar-ferias/",
-   "https://4gnews.pt/quem-tem-carta-de-conducao-vai-sentir-estas-mudancas-em-2027-em-portugal/",
-   "https://4gnews.pt/custa-5-95-na-action-o-acessorio-que-todas-as-arvores-de-natal-precisam/",
-   "https://4gnews.pt/o-proximo-iphone-barato-da-apple-vai-ganhar-o-que-faltava-e-as-imagens-ja-circulam/",
-   "https://4gnews.pt/e-a-serie-mais-vista-da-netflix-mas-tem-apenas-5-2-10-no-imdb-o-que-diz-a-critica/"
+   "https://4gnews.pt/braun-serie-5-natal/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217394",
@@ -2545,11 +2548,10 @@
   ]
  },
  "ordem_geral": [
-  26,
   4,
   29
  ],
- "ultima_dica_geral": "2026-12-17",
+ "ultima_dica_geral": "2026-12-18",
  "ordem_ai": [
   14,
   2,
@@ -2559,8 +2561,7 @@
  ],
  "ultima_dica_ai": "2026-12-17",
  "ordem_cursos": [
-  11,
   21
  ],
- "ultimo_curso": "2026-12-17"
+ "ultimo_curso": "2026-12-18"
 }
