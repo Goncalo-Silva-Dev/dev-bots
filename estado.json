@@ -1,6 +1,8 @@
 {
  "vistos": {
   "https://www.freecodecamp.org/news/rss/": [
+   "6b25ab816a5fc754e8bf3202",
+   "6b25ab0e6d80efd9e74a9c8d",
    "6b248ccd6d7e2be42de2b9ab",
    "6b23095a5001b2ba89367ac6",
    "6b22b92c6568701749794ad4",
@@ -86,13 +88,19 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=50960304",
+   "https://news.ycombinator.com/item?id=50958822",
+   "https://news.ycombinator.com/item?id=50957790",
    "https://news.ycombinator.com/item?id=50957517",
-   "https://news.ycombinator.com/item?id=50955223",
+   "https://news.ycombinator.com/item?id=50957123",
+   "https://news.ycombinator.com/item?id=50956530",
    "https://news.ycombinator.com/item?id=50955002",
+   "https://news.ycombinator.com/item?id=50954980",
    "https://news.ycombinator.com/item?id=50953587",
    "https://news.ycombinator.com/item?id=50953345",
    "https://news.ycombinator.com/item?id=50953208",
    "https://news.ycombinator.com/item?id=50951802",
+   "https://news.ycombinator.com/item?id=50955223",
    "https://news.ycombinator.com/item?id=50951237",
    "https://news.ycombinator.com/item?id=50950472",
    "https://news.ycombinator.com/item?id=50948647",
@@ -379,13 +387,7 @@
    "https://news.ycombinator.com/item?id=50594911",
    "https://news.ycombinator.com/item?id=50591853",
    "https://news.ycombinator.com/item?id=50582069",
-   "https://news.ycombinator.com/item?id=50589618",
-   "https://news.ycombinator.com/item?id=50588982",
-   "https://news.ycombinator.com/item?id=50587875",
-   "https://news.ycombinator.com/item?id=50587208",
-   "https://news.ycombinator.com/item?id=50583028",
-   "https://news.ycombinator.com/item?id=50546587",
-   "https://news.ycombinator.com/item?id=50579568"
+   "https://news.ycombinator.com/item?id=50589618"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
@@ -1927,6 +1929,7 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159052",
    "https://pplware.sapo.pt/?p=1159038",
    "https://pplware.sapo.pt/?p=1158874",
    "https://pplware.sapo.pt/?p=1158740",
@@ -2225,10 +2228,10 @@
    "https://pplware.sapo.pt/?p=1154998",
    "https://pplware.sapo.pt/?p=1155004",
    "https://pplware.sapo.pt/?p=1154943",
-   "https://pplware.sapo.pt/?p=1152522",
-   "https://pplware.sapo.pt/?p=1154995"
+   "https://pplware.sapo.pt/?p=1152522"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/conteudo-ia-nas-redes-sociais-ha-formas-de-reduzir-o-que-aparece-no-feed/",
    "https://4gnews.pt/cidade-portuguesa-encontrou-solucao-para-quem-nao-pode-carregar-carro-eletrico-em-casa/",
    "https://4gnews.pt/este-candeeiro-alternativo-da-action-custa-menos-de-6-e-nao-precisa-de-tomada/",
    "https://4gnews.pt/iphone-18-e-18e-lado-a-lado-novas-imagens-mostram-grandes-mudancas-no-modelo-mais-barato/",
@@ -2527,8 +2530,7 @@
    "https://4gnews.pt/3-relogios-inteligentes-em-promocao-que-sao-excelentes-prendas-de-natal/",
    "https://4gnews.pt/eletricidade-falha-a-5-6-e-7-de-dezembro-em-portugal-ve-onde/",
    "https://4gnews.pt/meo-nos-vodafone-ou-digi-anacom-revela-quem-tem-mais-reclamacoes/",
-   "https://4gnews.pt/a-action-vende-este-essencial-de-casa-de-banho-e-custa-menos-de-30/",
-   "https://4gnews.pt/gog-oferece-jogo-gratis-de-misterio-e-investigacao-por-tempo-limitado/"
+   "https://4gnews.pt/a-action-vende-este-essencial-de-casa-de-banho-e-custa-menos-de-30/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217394",
