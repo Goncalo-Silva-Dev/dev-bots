@@ -88,13 +88,14 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
-   "https://news.ycombinator.com/item?id=50978627",
    "https://news.ycombinator.com/item?id=50976255",
    "https://news.ycombinator.com/item?id=50975635",
    "https://news.ycombinator.com/item?id=50975131",
    "https://news.ycombinator.com/item?id=50974454",
-   "https://news.ycombinator.com/item?id=50972208",
    "https://news.ycombinator.com/item?id=50968353",
+   "https://news.ycombinator.com/item?id=50945257",
+   "https://news.ycombinator.com/item?id=50978627",
+   "https://news.ycombinator.com/item?id=50972208",
    "https://news.ycombinator.com/item?id=50971112",
    "https://news.ycombinator.com/item?id=50965782",
    "https://news.ycombinator.com/item?id=50965110",
@@ -386,8 +387,7 @@
    "https://news.ycombinator.com/item?id=50630594",
    "https://news.ycombinator.com/item?id=50627783",
    "https://news.ycombinator.com/item?id=50598555",
-   "https://news.ycombinator.com/item?id=50627340",
-   "https://news.ycombinator.com/item?id=50624497"
+   "https://news.ycombinator.com/item?id=50627340"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
@@ -1939,6 +1939,10 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159237",
+   "https://pplware.sapo.pt/?p=1159233",
+   "https://pplware.sapo.pt/?p=1158104",
+   "https://pplware.sapo.pt/?p=1158073",
    "https://pplware.sapo.pt/?p=1159197",
    "https://pplware.sapo.pt/?p=1159186",
    "https://pplware.sapo.pt/?p=1159189",
@@ -2234,13 +2238,13 @@
    "https://pplware.sapo.pt/?p=1155327",
    "https://pplware.sapo.pt/?p=1155163",
    "https://pplware.sapo.pt/?p=1155193",
-   "https://pplware.sapo.pt/?p=1155189",
-   "https://pplware.sapo.pt/?p=1155153",
-   "https://pplware.sapo.pt/?p=1155141",
-   "https://pplware.sapo.pt/?p=1155186",
-   "https://pplware.sapo.pt/?p=1155179"
+   "https://pplware.sapo.pt/?p=1155189"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/autenticacao-gov-sofre-falha-de-seguranca-e-centro-nacional-de-ciberseguranca-deixa-aviso-importante-aos-portugueses/",
+   "https://4gnews.pt/anacom-obriga-digi-vodafone-meo-e-nos-a-cumprir-nova-regra-em-2027-que-vai-poupar-dinheiro-aos-portugueses/",
+   "https://4gnews.pt/apple-prepara-cinco-iphones-para-2027-e-ha-uma-mudanca-historica-que-salta-a-vista/",
+   "https://4gnews.pt/volkswagen-id-polo-2026-ensaio/",
    "https://4gnews.pt/epic-games-oferece-jogo-de-17-99-gratuitamente-neste-domingo-20/",
    "https://4gnews.pt/galaxy-s27-pro-deve-mesmo-ter-uma-vantagem-inesperada-face-ao-ultra-e-ja-sabemos-qual-e/",
    "https://4gnews.pt/google-mensagens-prepara-se-para-recuperar-a-funcionalidade-que-nunca-devia-ter-desaparecido/",
@@ -2536,11 +2540,7 @@
    "https://4gnews.pt/seguranca-social-nova-regra-obrigatoria-entra-em-vigor-ja-em-janeiro-de-2027/",
    "https://4gnews.pt/multibanco-como-detetar-e-proteger-do-esquema-que-esvazia-contas/",
    "https://4gnews.pt/google-fotos-tem-5-definicoes-que-deves-rever-ja-antes-que-te-arrependas/",
-   "https://4gnews.pt/xiaomi-anuncia-coluna-inteligente-com-ecra-que-pode-controlar-milhares-de-dispositivos/",
-   "https://4gnews.pt/muitos-condutores-nao-sabem-mas-esta-e-explicacao-porque-o-waze-os-manda-por-caminhos-que-o-google-maps-evita/",
-   "https://4gnews.pt/nem-so-a-epic-games-tem-prendas-de-natal-steam-acaba-de-estrear-7-jogos-gratis/",
-   "https://4gnews.pt/ikea-lanca-candeeiro-genial-com-funcionalidade-muito-poucos-oferecem/",
-   "https://4gnews.pt/minisserie-de-8-episodios-e-o-maior-fenomeno-de-2026-na-netflix-120-8-milhoes-de-visualizacoes/"
+   "https://4gnews.pt/xiaomi-anuncia-coluna-inteligente-com-ecra-que-pode-controlar-milhares-de-dispositivos/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217429",
