@@ -1,6 +1,7 @@
 {
  "vistos": {
   "https://www.freecodecamp.org/news/rss/": [
+   "6b2891c51d2570aa85636085",
    "6b25ab816a5fc754e8bf3202",
    "6b25ab0e6d80efd9e74a9c8d",
    "6b248ccd6d7e2be42de2b9ab",
@@ -88,17 +89,20 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=50984048",
+   "https://news.ycombinator.com/item?id=50983734",
+   "https://news.ycombinator.com/item?id=50983207",
    "https://news.ycombinator.com/item?id=50980867",
-   "https://news.ycombinator.com/item?id=50979897",
+   "https://news.ycombinator.com/item?id=50978627",
    "https://news.ycombinator.com/item?id=50977627",
    "https://news.ycombinator.com/item?id=50976255",
+   "https://news.ycombinator.com/item?id=50952276",
+   "https://news.ycombinator.com/item?id=50979897",
    "https://news.ycombinator.com/item?id=50975131",
    "https://news.ycombinator.com/item?id=50974454",
-   "https://news.ycombinator.com/item?id=50952276",
    "https://news.ycombinator.com/item?id=50945257",
    "https://news.ycombinator.com/item?id=50975635",
    "https://news.ycombinator.com/item?id=50968353",
-   "https://news.ycombinator.com/item?id=50978627",
    "https://news.ycombinator.com/item?id=50972208",
    "https://news.ycombinator.com/item?id=50971112",
    "https://news.ycombinator.com/item?id=50965782",
@@ -384,10 +388,7 @@
    "https://news.ycombinator.com/item?id=50641171",
    "https://news.ycombinator.com/item?id=50639698",
    "https://news.ycombinator.com/item?id=50638032",
-   "https://news.ycombinator.com/item?id=50637220",
-   "https://news.ycombinator.com/item?id=50634658",
-   "https://news.ycombinator.com/item?id=50633922",
-   "https://news.ycombinator.com/item?id=50630809"
+   "https://news.ycombinator.com/item?id=50637220"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
@@ -692,6 +693,7 @@
    "https://arstechnica.com/culture/2026/11/screenless-gps-slate-auto-says-remember-the-road-atlas/"
   ],
   "https://www.theverge.com/rss/index.xml": [
+   "https://www.theverge.com/?p=1060034",
    "https://www.theverge.com/?p=1026041",
    "https://www.theverge.com/?p=1059387",
    "https://www.theverge.com/?p=1057494",
@@ -990,10 +992,10 @@
    "https://www.theverge.com/?p=1038892",
    "https://www.theverge.com/?p=1037749",
    "https://www.theverge.com/?p=1038834",
-   "https://www.theverge.com/?p=1035460",
-   "https://www.theverge.com/?p=1038692"
+   "https://www.theverge.com/?p=1035460"
   ],
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": [
+   "https://www.theverge.com/?p=1060034",
    "https://www.theverge.com/?p=1059950",
    "https://www.theverge.com/?p=1059120",
    "https://www.theverge.com/?p=1059453",
@@ -1786,6 +1788,11 @@
    "https://openai.com/index/jalapeno-first-results"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=50984235",
+   "https://news.ycombinator.com/item?id=50984133",
+   "https://news.ycombinator.com/item?id=50984048",
+   "https://news.ycombinator.com/item?id=50983657",
+   "https://news.ycombinator.com/item?id=50977135",
    "https://news.ycombinator.com/item?id=50971112",
    "https://news.ycombinator.com/item?id=50970379",
    "https://news.ycombinator.com/item?id=50966598",
@@ -1939,6 +1946,7 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159271",
    "https://pplware.sapo.pt/?p=1159260",
    "https://pplware.sapo.pt/?p=1159237",
    "https://pplware.sapo.pt/?p=1159233",
@@ -2237,8 +2245,7 @@
    "https://pplware.sapo.pt/?p=1155135",
    "https://pplware.sapo.pt/?p=1153610",
    "https://pplware.sapo.pt/?p=1155327",
-   "https://pplware.sapo.pt/?p=1155163",
-   "https://pplware.sapo.pt/?p=1155193"
+   "https://pplware.sapo.pt/?p=1155163"
   ],
   "https://www.4gnews.pt/feed/": [
    "https://4gnews.pt/rio-ave-vs-benfica-onde-e-a-que-horas-ver-o-jogo-da-liga-portuguesa/",
