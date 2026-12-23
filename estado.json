@@ -1,6 +1,7 @@
 {
  "vistos": {
   "https://www.freecodecamp.org/news/rss/": [
+   "6b2ae0594a25356ad14e592c",
    "6b29de3858e6c952daccef9c",
    "6b2891c51d2570aa85636085",
    "6b25ab816a5fc754e8bf3202",
@@ -90,13 +91,17 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
-   "https://news.ycombinator.com/item?id=51023701",
-   "https://news.ycombinator.com/item?id=51022703",
+   "https://news.ycombinator.com/item?id=51026332",
+   "https://news.ycombinator.com/item?id=51025885",
+   "https://news.ycombinator.com/item?id=51023153",
+   "https://news.ycombinator.com/item?id=51022963",
    "https://news.ycombinator.com/item?id=51022690",
-   "https://news.ycombinator.com/item?id=51020354",
-   "https://news.ycombinator.com/item?id=51019938",
    "https://news.ycombinator.com/item?id=51019482",
    "https://news.ycombinator.com/item?id=51019176",
+   "https://news.ycombinator.com/item?id=51023701",
+   "https://news.ycombinator.com/item?id=51022703",
+   "https://news.ycombinator.com/item?id=51020354",
+   "https://news.ycombinator.com/item?id=51019938",
    "https://news.ycombinator.com/item?id=51018472",
    "https://news.ycombinator.com/item?id=51016411",
    "https://news.ycombinator.com/item?id=51012156",
@@ -385,13 +390,13 @@
    "https://news.ycombinator.com/item?id=50687538",
    "https://news.ycombinator.com/item?id=50686688",
    "https://news.ycombinator.com/item?id=50684400",
-   "https://news.ycombinator.com/item?id=50687973",
-   "https://news.ycombinator.com/item?id=50682659",
-   "https://news.ycombinator.com/item?id=50681616",
-   "https://news.ycombinator.com/item?id=50681509",
-   "https://news.ycombinator.com/item?id=50678901"
+   "https://news.ycombinator.com/item?id=50687973"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
+   "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
    "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
    "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
@@ -687,13 +692,12 @@
    "https://arstechnica.com/gaming/2026/11/civilization-studio-firaxis-games-lays-off-a-third-of-staff/",
    "https://arstechnica.com/culture/2026/11/humanity-braces-for-an-alien-invasion-in-3-body-problem-s2-teaser/",
    "https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/",
-   "https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex/",
-   "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
-   "https://arstechnica.com/tech-policy/2026/11/house-democrats-promise-a-us-return-to-global-climate-talks/",
-   "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-   "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/"
+   "https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex/"
   ],
   "https://www.theverge.com/rss/index.xml": [
+   "https://www.theverge.com/?p=1062395",
+   "https://www.theverge.com/?p=1062349",
+   "https://www.theverge.com/?p=1062176",
    "https://www.theverge.com/?p=1062091",
    "https://www.theverge.com/?p=1062107",
    "https://www.theverge.com/?p=1060629",
@@ -990,10 +994,7 @@
    "https://www.theverge.com/?p=1040652",
    "https://www.theverge.com/?post_type=vm_stream&p=1030422",
    "https://www.theverge.com/?p=1040819",
-   "https://www.theverge.com/?p=1034512",
-   "https://www.theverge.com/?p=1040497",
-   "https://www.theverge.com/?p=1040699",
-   "https://www.theverge.com/?p=1040134"
+   "https://www.theverge.com/?p=1034512"
   ],
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": [
    "https://www.theverge.com/?p=1062107",
@@ -1804,7 +1805,9 @@
    "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51026332",
    "https://news.ycombinator.com/item?id=51022963",
+   "https://news.ycombinator.com/item?id=51022760",
    "https://news.ycombinator.com/item?id=51022703",
    "https://news.ycombinator.com/item?id=51020354",
    "https://news.ycombinator.com/item?id=51019938",
@@ -1980,6 +1983,11 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159724",
+   "https://pplware.sapo.pt/?p=1159709",
+   "https://pplware.sapo.pt/?p=1159690",
+   "https://pplware.sapo.pt/?p=1158799",
+   "https://pplware.sapo.pt/?p=1159683",
    "https://pplware.sapo.pt/?p=1159670",
    "https://pplware.sapo.pt/?p=1159639",
    "https://pplware.sapo.pt/?p=1159624",
@@ -2274,14 +2282,16 @@
    "https://pplware.sapo.pt/?p=1156367",
    "https://pplware.sapo.pt/?p=1155486",
    "https://pplware.sapo.pt/?p=1156404",
-   "https://pplware.sapo.pt/?p=1156397",
-   "https://pplware.sapo.pt/?p=1156353",
-   "https://pplware.sapo.pt/?p=1156385",
-   "https://pplware.sapo.pt/?p=1156392",
-   "https://pplware.sapo.pt/?p=1155901",
-   "https://pplware.sapo.pt/?p=1156218"
+   "https://pplware.sapo.pt/?p=1156397"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/este-acessorio-da-action-custa-menos-de-3-euros-e-carrega-rapido-o-telemovel/",
+   "https://4gnews.pt/5-erros-ao-mudares-de-operadora-que-te-podem-trazer-custos-inesperados/",
+   "https://4gnews.pt/galaxy-fit-4-lojas-revelam-tudo-sobre-a-nova-pulseira-incluindo-o-preco-europeu/",
+   "https://4gnews.pt/estado-deixa-serio-aviso-a-quem-tem-a-carta-de-conducao-no-telemovel/",
+   "https://4gnews.pt/a-proxima-loja-do-ikea-em-portugal-esta-quase-a-abrir-sabes-onde/",
+   "https://4gnews.pt/epic-games-da-mais-um-presente-de-natal-nesta-quarta-feira-com-jogo-gratis-por-tempo-limitado/",
+   "https://4gnews.pt/mudanca-de-fornecedor-de-luz-o-erro-que-pode-fazer-a-fatura-disparar/",
    "https://4gnews.pt/apple-pede-a-todos-os-utilizadores-de-iphone-que-atualizem-o-quanto-antes/",
    "https://4gnews.pt/poucos-sabem-mas-a-estante-mais-famosa-do-ikea-esconde-um-segredo/",
    "https://4gnews.pt/se-es-cliente-digi-e-vais-trocar-de-telemovel-tens-de-saber-isto-antes-de-tudo/",
@@ -2574,14 +2584,7 @@
    "https://4gnews.pt/robos-de-cozinha-philips-outra-vez-no-preco-mais-baixo/",
    "https://4gnews.pt/prime-video-passa-a-reunir-sete-servicos-de-streaming-numa-so-aplicacao/",
    "https://4gnews.pt/esta-definicao-escondida-da-netflix-arruina-a-experiencia-e-poucos-sabem-desativa-la/",
-   "https://4gnews.pt/galaxy-s27-pode-chegar-mais-caro-com-uma-mudanca-que-nao-vais-gostar/",
-   "https://4gnews.pt/es-do-sporting-e-usas-mb-way-este-gadget-custa-14-99-e-e-perfeito-para-ti/",
-   "https://4gnews.pt/o-unico-telemovel-ate-100-que-compraria-para-mim-em-2026/",
-   "https://4gnews.pt/por-menos-de-17-euros-a-action-vende-uma-mesa-com-um-extra-inesperado/",
-   "https://4gnews.pt/the-game-awards-2026-a-que-horas-e-onde-ver-a-cerimonia-em-portugal/",
-   "https://4gnews.pt/muse-chega-a-portugal-e-leva-um-assistente-pessoal-para-o-teu-whatsapp/",
-   "https://4gnews.pt/auriculares-e-auscultadores-sony-ficam-ate-78-27-mais-baratos-na-amazon/",
-   "https://4gnews.pt/liverpool-x-fc-porto-onde-e-a-que-horas-ver-o-jogo-da-liga-dos-campeoes/"
+   "https://4gnews.pt/galaxy-s27-pode-chegar-mais-caro-com-uma-mudanca-que-nao-vais-gostar/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217477",
