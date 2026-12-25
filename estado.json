@@ -95,6 +95,7 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=51041924",
    "https://news.ycombinator.com/item?id=51039205",
    "https://news.ycombinator.com/item?id=51039008",
    "https://news.ycombinator.com/item?id=51036170",
@@ -393,8 +394,7 @@
    "https://news.ycombinator.com/item?id=50748168",
    "https://news.ycombinator.com/item?id=50747624",
    "https://news.ycombinator.com/item?id=50744609",
-   "https://news.ycombinator.com/item?id=50752861",
-   "https://news.ycombinator.com/item?id=50751083"
+   "https://news.ycombinator.com/item?id=50752861"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
@@ -1813,14 +1813,19 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51036170",
+   "https://news.ycombinator.com/item?id=51028083",
+   "https://news.ycombinator.com/item?id=51027595",
    "https://news.ycombinator.com/item?id=51026332",
    "https://news.ycombinator.com/item?id=51022963",
    "https://news.ycombinator.com/item?id=51022760",
    "https://news.ycombinator.com/item?id=51022703",
+   "https://news.ycombinator.com/item?id=51022204",
    "https://news.ycombinator.com/item?id=51020354",
    "https://news.ycombinator.com/item?id=51019938",
    "https://news.ycombinator.com/item?id=51016411",
    "https://news.ycombinator.com/item?id=51013474",
+   "https://news.ycombinator.com/item?id=51012583",
    "https://news.ycombinator.com/item?id=51011848",
    "https://news.ycombinator.com/item?id=51010756",
    "https://news.ycombinator.com/item?id=51009951",
@@ -2293,6 +2298,8 @@
    "https://pplware.sapo.pt/?p=1156447"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/tempestade-solar-provoca-fenomeno-raro-em-portugal-ve-aqui-as-imagens/",
+   "https://4gnews.pt/ben-shelton-x-alexander-zverev-onde-e-a-que-horas-ver-a-final-do-us-open/",
    "https://4gnews.pt/onde-ver-os-jogos-de-natal-da-nba-em-portugal-ve-a-lista-completa/",
    "https://4gnews.pt/onde-encontrar-jogos-gratis-para-pc-android-e-iphone/",
    "https://4gnews.pt/sony-wh-ch730n-review/",
@@ -2590,9 +2597,7 @@
    "https://4gnews.pt/aspirador-philips-hepa-mais-barato-que-na-black-friday/",
    "https://4gnews.pt/muitos-portugueses-nao-sabem-mas-a-app-do-sns-24-justifica-as-tuas-faltas-ao-trabalho-basta-fazer-isto/",
    "https://4gnews.pt/xiaomi-18-e-oficial-com-as-mesmas-camaras-leica-de-200-mp-do-xiaomi-18-pro/",
-   "https://4gnews.pt/jbl-live-780nc-mais-baratos-que-na-black-friday/",
-   "https://4gnews.pt/huawei-lanca-globalmente-novos-auriculares-freebuds-7-com-uma-caracteristica-inedita/",
-   "https://4gnews.pt/estes-3-menus-da-google-podem-denunciar-quem-anda-a-usar-a-tua-conta/"
+   "https://4gnews.pt/jbl-live-780nc-mais-baratos-que-na-black-friday/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217477",
