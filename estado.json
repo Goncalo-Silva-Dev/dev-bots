@@ -96,6 +96,9 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=51062875",
+   "https://news.ycombinator.com/item?id=51062162",
+   "https://news.ycombinator.com/item?id=51061881",
    "https://news.ycombinator.com/item?id=51054158",
    "https://news.ycombinator.com/item?id=51053147",
    "https://news.ycombinator.com/item?id=51052051",
@@ -392,10 +395,7 @@
    "https://news.ycombinator.com/item?id=50767100",
    "https://news.ycombinator.com/item?id=50759568",
    "https://news.ycombinator.com/item?id=50758376",
-   "https://news.ycombinator.com/item?id=50757548",
-   "https://news.ycombinator.com/item?id=50762554",
-   "https://news.ycombinator.com/item?id=50760520",
-   "https://news.ycombinator.com/item?id=50759957"
+   "https://news.ycombinator.com/item?id=50757548"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
@@ -1815,6 +1815,7 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51062875",
    "https://news.ycombinator.com/item?id=51050528",
    "https://news.ycombinator.com/item?id=51036170",
    "https://news.ycombinator.com/item?id=51028083",
@@ -1999,6 +2000,11 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159989",
+   "https://pplware.sapo.pt/?p=1159947",
+   "https://pplware.sapo.pt/?p=1159957",
+   "https://pplware.sapo.pt/?p=1159429",
+   "https://pplware.sapo.pt/?p=1159958",
    "https://pplware.sapo.pt/?p=1159933",
    "https://pplware.sapo.pt/?p=1159931",
    "https://pplware.sapo.pt/?p=1159929",
@@ -2293,14 +2299,14 @@
    "https://pplware.sapo.pt/?p=1156827",
    "https://pplware.sapo.pt/?p=1154175",
    "https://pplware.sapo.pt/?p=1156761",
-   "https://pplware.sapo.pt/?p=1156413",
-   "https://pplware.sapo.pt/?p=1156795",
-   "https://pplware.sapo.pt/?p=1156787",
-   "https://pplware.sapo.pt/?p=1156808",
-   "https://pplware.sapo.pt/?p=1156805",
-   "https://pplware.sapo.pt/?p=1156762"
+   "https://pplware.sapo.pt/?p=1156413"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/oficial-google-mensagens-elimina-funcionalidade-muito-util-e-ja-esta-a-avisar-os-utilizadores/",
+   "https://4gnews.pt/steam-nao-fica-para-tras-da-epic-games-e-oferece-mais-7-jogos-completamente-gratis/",
+   "https://4gnews.pt/novas-imagens-do-iphone-18-ja-circulam-e-revelam-surpresa-que-poucos-esperavam/",
+   "https://4gnews.pt/google-keep-tem-uma-funcionalidade-escondida-que-todos-os-utilizadores-devem-conhecer/",
+   "https://4gnews.pt/action-lanca-produto-por-1-49-euros-que-e-obrigatorio-para-todos-os-portugueses-que-conduzem-no-inverno/",
    "https://4gnews.pt/nothing-lanca-telemovel-mais-barato-de-sempre-e-ha-uma-grande-mudanca-no-design/",
    "https://4gnews.pt/minisserie-da-netflix-e-o-ultimo-fenomeno-de-2026-20-milhoes-de-visualizacoes-em-10-dias/",
    "https://4gnews.pt/seguranca-social-deixa-serio-aviso-milhares-de-familias-tem-ate-31-de-dezembro-para-evitar-perder-este-apoio/",
@@ -2595,12 +2601,7 @@
    "https://4gnews.pt/revolut-tem-uma-grande-novidade-para-quem-anda-de-tvde-em-portugal/",
    "https://4gnews.pt/gemini-ja-transcreve-ate-8-horas-de-audio-de-uma-so-vez/",
    "https://4gnews.pt/prenda-quem-corre-garmin-voltou-preco-mais-baixo/",
-   "https://4gnews.pt/esta-funcao-escondida-na-app-da-uber-pode-proteger-te-numa-viagem-incomoda/",
-   "https://4gnews.pt/melhores-documentarios-da-netflix-para-ver-em-portugal/",
-   "https://4gnews.pt/afinal-o-galaxy-s27-pode-escapar-a-um-corte-de-50-no-armazenamento/",
-   "https://4gnews.pt/o-telemovel-mais-falado-do-momento-tem-uma-oferta-que-nao-podes-ignorar/",
-   "https://4gnews.pt/action-vende-plafon-por-menos-de-20-euros-com-um-extra-invulgar/",
-   "https://4gnews.pt/fritadeira-cosori-bate-preco-black-friday/"
+   "https://4gnews.pt/esta-funcao-escondida-na-app-da-uber-pode-proteger-te-numa-viagem-incomoda/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217477",
@@ -2652,7 +2653,6 @@
  ],
  "ultima_dica_geral": "2026-12-26",
  "ordem_ai": [
-  10,
   11,
   14,
   4,
@@ -2665,7 +2665,7 @@
   5,
   9
  ],
- "ultima_dica_ai": "2026-12-25",
+ "ultima_dica_ai": "2026-12-26",
  "ordem_cursos": [
   26,
   1,
