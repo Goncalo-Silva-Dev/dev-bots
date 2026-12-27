@@ -99,8 +99,9 @@
    "https://news.ycombinator.com/item?id=51062875",
    "https://news.ycombinator.com/item?id=51061881",
    "https://news.ycombinator.com/item?id=51061657",
-   "https://news.ycombinator.com/item?id=51060641",
    "https://news.ycombinator.com/item?id=51055663",
+   "https://news.ycombinator.com/item?id=51053815",
+   "https://news.ycombinator.com/item?id=51060641",
    "https://news.ycombinator.com/item?id=51062162",
    "https://news.ycombinator.com/item?id=51054158",
    "https://news.ycombinator.com/item?id=51053147",
@@ -394,8 +395,7 @@
    "https://news.ycombinator.com/item?id=50762585",
    "https://news.ycombinator.com/item?id=50762368",
    "https://news.ycombinator.com/item?id=50758542",
-   "https://news.ycombinator.com/item?id=50757517",
-   "https://news.ycombinator.com/item?id=50767100"
+   "https://news.ycombinator.com/item?id=50757517"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
@@ -1815,6 +1815,7 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51063812",
    "https://news.ycombinator.com/item?id=51062875",
    "https://news.ycombinator.com/item?id=51050528",
    "https://news.ycombinator.com/item?id=51036170",
@@ -2000,6 +2001,7 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1160033",
    "https://pplware.sapo.pt/?p=1160019",
    "https://pplware.sapo.pt/?p=1160002",
    "https://pplware.sapo.pt/?p=1159994",
@@ -2298,8 +2300,7 @@
    "https://pplware.sapo.pt/?p=1157066",
    "https://pplware.sapo.pt/?p=1156855",
    "https://pplware.sapo.pt/?p=1156856",
-   "https://pplware.sapo.pt/?p=1156826",
-   "https://pplware.sapo.pt/?p=1156844"
+   "https://pplware.sapo.pt/?p=1156826"
   ],
   "https://www.4gnews.pt/feed/": [
    "https://4gnews.pt/janeiro-chega-com-mas-noticias-para-quem-anda-de-transportes-em-lisboa/",
