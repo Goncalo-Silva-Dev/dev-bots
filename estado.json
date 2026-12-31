@@ -101,14 +101,15 @@
    "https://news.ycombinator.com/item?id=51121758",
    "https://news.ycombinator.com/item?id=51121362",
    "https://news.ycombinator.com/item?id=51120999",
+   "https://news.ycombinator.com/item?id=51120890",
    "https://news.ycombinator.com/item?id=51120884",
    "https://news.ycombinator.com/item?id=51120843",
+   "https://news.ycombinator.com/item?id=51090202",
    "https://news.ycombinator.com/item?id=51121955",
    "https://news.ycombinator.com/item?id=51119124",
    "https://news.ycombinator.com/item?id=51117176",
    "https://news.ycombinator.com/item?id=51115249",
    "https://news.ycombinator.com/item?id=51094394",
-   "https://news.ycombinator.com/item?id=51090202",
    "https://news.ycombinator.com/item?id=51114459",
    "https://news.ycombinator.com/item?id=51111927",
    "https://news.ycombinator.com/item?id=51109767",
@@ -394,8 +395,7 @@
    "https://news.ycombinator.com/item?id=50870018",
    "https://news.ycombinator.com/item?id=50869171",
    "https://news.ycombinator.com/item?id=50867875",
-   "https://news.ycombinator.com/item?id=50867581",
-   "https://news.ycombinator.com/item?id=50867211"
+   "https://news.ycombinator.com/item?id=50867581"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
@@ -1828,6 +1828,9 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51129158",
+   "https://news.ycombinator.com/item?id=51128612",
+   "https://news.ycombinator.com/item?id=51123733",
    "https://news.ycombinator.com/item?id=51121955",
    "https://news.ycombinator.com/item?id=51114459",
    "https://news.ycombinator.com/item?id=51104907",
@@ -2037,6 +2040,9 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1160679",
+   "https://pplware.sapo.pt/?p=1160642",
+   "https://pplware.sapo.pt/?p=1160653",
    "https://pplware.sapo.pt/?p=1160625",
    "https://pplware.sapo.pt/?p=1160618",
    "https://pplware.sapo.pt/?p=1157476",
@@ -2333,12 +2339,10 @@
    "https://pplware.sapo.pt/?p=1158475",
    "https://pplware.sapo.pt/?p=1158535",
    "https://pplware.sapo.pt/?p=1158395",
-   "https://pplware.sapo.pt/?p=1157887",
-   "https://pplware.sapo.pt/?p=1158526",
-   "https://pplware.sapo.pt/?p=1158489",
-   "https://pplware.sapo.pt/?p=1158468"
+   "https://pplware.sapo.pt/?p=1157887"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/conduzi-dezenas-de-carros-em-2026-e-estes-sao-os-5-que-mais-gostei/",
    "https://4gnews.pt/playstation-revela-os-jogos-gratis-de-janeiro-para-subscritores-da-ps-plus/",
    "https://4gnews.pt/nos-da-ate-200-em-cartao-continente-aos-novos-clientes/",
    "https://4gnews.pt/google-confirma-ataque-informatico-e-roubo-de-codigo-do-gemini/",
@@ -2637,8 +2641,7 @@
    "https://4gnews.pt/burlas-por-sms-estas-sao-as-expressoes-que-te-podem-enganar/",
    "https://4gnews.pt/internet-rapida-ja-chega-a-96-de-portugal-mas-ha-5-concelhos-para-tras/",
    "https://4gnews.pt/paises-da-uniao-europeia-dizem-sim-a-conducao-assistida-da-tesla-e-portugal/",
-   "https://4gnews.pt/minisserie-de-6-episodios-baseada-em-crime-real-ja-e-a-mais-vista-da-netflix-no-mundo/",
-   "https://4gnews.pt/one-ui-9-watch-estavel-chega-ao-galaxy-watch-de-2024/"
+   "https://4gnews.pt/minisserie-de-6-episodios-baseada-em-crime-real-ja-e-a-mais-vista-da-netflix-no-mundo/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217515",
