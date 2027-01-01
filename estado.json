@@ -99,8 +99,11 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=51143884",
    "https://news.ycombinator.com/item?id=51139671",
+   "https://news.ycombinator.com/item?id=51139409",
    "https://news.ycombinator.com/item?id=51138528",
+   "https://news.ycombinator.com/item?id=51137492",
    "https://news.ycombinator.com/item?id=51136885",
    "https://news.ycombinator.com/item?id=51134890",
    "https://news.ycombinator.com/item?id=51133672",
@@ -395,10 +398,7 @@
    "https://news.ycombinator.com/item?id=50891222",
    "https://news.ycombinator.com/item?id=50889233",
    "https://news.ycombinator.com/item?id=50889013",
-   "https://news.ycombinator.com/item?id=50892409",
-   "https://news.ycombinator.com/item?id=50888574",
-   "https://news.ycombinator.com/item?id=50888073",
-   "https://news.ycombinator.com/item?id=50880229"
+   "https://news.ycombinator.com/item?id=50892409"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
@@ -1832,6 +1832,10 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51141318",
+   "https://news.ycombinator.com/item?id=51139415",
+   "https://news.ycombinator.com/item?id=51139409",
+   "https://news.ycombinator.com/item?id=51134890",
    "https://news.ycombinator.com/item?id=51130327",
    "https://news.ycombinator.com/item?id=51130170",
    "https://news.ycombinator.com/item?id=51129875",
@@ -2047,6 +2051,8 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1159722",
+   "https://pplware.sapo.pt/?p=1160787",
    "https://pplware.sapo.pt/?p=1160775",
    "https://pplware.sapo.pt/?p=1160723",
    "https://pplware.sapo.pt/?p=1160195",
@@ -2344,11 +2350,11 @@
    "https://pplware.sapo.pt/?p=1158659",
    "https://pplware.sapo.pt/?p=1157413",
    "https://pplware.sapo.pt/?p=1158634",
-   "https://pplware.sapo.pt/?p=1158675",
-   "https://pplware.sapo.pt/?p=1158669",
-   "https://pplware.sapo.pt/?p=1158609"
+   "https://pplware.sapo.pt/?p=1158675"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/estas-a-usar-a-tua-powerbank-da-forma-errada-nao-facas-isto/",
+   "https://4gnews.pt/as-minhas-recomendacoes-de-telemoveis-em-2026-mudaram-ha-uma-razao-para-isso/",
    "https://4gnews.pt/esta-ferramenta-do-youtube-permite-ler-um-video-sem-ter-de-o-ver/",
    "https://4gnews.pt/de-28-49-para-0-epic-games-fecha-2026-com-fps-gratis-para-jogar-com-amigos/",
    "https://4gnews.pt/nao-facas-isto-ao-teu-telefone-android/",
@@ -2646,9 +2652,7 @@
    "https://4gnews.pt/gas-e-luz-aumento-de-precos-quanto-vais-pagar-em-2027/",
    "https://4gnews.pt/action-volta-a-ter-uma-camara-dupla-para-o-carro-dashcam-por-menos-de-20-euros/",
    "https://4gnews.pt/este-jogo-da-steam-deixou-de-custar-7-79-e-ficou-gratis-para-sempre/",
-   "https://4gnews.pt/o-melhor-telemovel-qualidade-preco-de-2026-esta-150-mais-barato-na-amazon/",
-   "https://4gnews.pt/um-dos-melhores-jogos-de-2026-ja-pode-ser-jogado-gratuitamente-com-a-amazon-prime/",
-   "https://4gnews.pt/ios-27-3-e-lancado-com-novas-funcoes-e-resolve-centenas-de-falhas-de-seguranca/"
+   "https://4gnews.pt/o-melhor-telemovel-qualidade-preco-de-2026-esta-150-mais-barato-na-amazon/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217515",
@@ -2674,7 +2678,6 @@
   ]
  },
  "ordem_geral": [
-  3,
   20,
   12,
   29,
@@ -2694,7 +2697,7 @@
   17,
   24
  ],
- "ultima_dica_geral": "2026-12-31",
+ "ultima_dica_geral": "2027-01-01",
  "ordem_ai": [
   0,
   13,
