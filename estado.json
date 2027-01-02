@@ -101,15 +101,17 @@
   "https://hnrss.org/frontpage?points=250": [
    "https://news.ycombinator.com/item?id=51150413",
    "https://news.ycombinator.com/item?id=51148915",
+   "https://news.ycombinator.com/item?id=51148557",
    "https://news.ycombinator.com/item?id=51147917",
    "https://news.ycombinator.com/item?id=51147905",
+   "https://news.ycombinator.com/item?id=51147014",
    "https://news.ycombinator.com/item?id=51146328",
    "https://news.ycombinator.com/item?id=51146184",
+   "https://news.ycombinator.com/item?id=51136885",
    "https://news.ycombinator.com/item?id=51147543",
    "https://news.ycombinator.com/item?id=51144190",
    "https://news.ycombinator.com/item?id=51143406",
    "https://news.ycombinator.com/item?id=51137492",
-   "https://news.ycombinator.com/item?id=51136885",
    "https://news.ycombinator.com/item?id=51143884",
    "https://news.ycombinator.com/item?id=51139671",
    "https://news.ycombinator.com/item?id=51139409",
@@ -396,9 +398,7 @@
    "https://news.ycombinator.com/item?id=50897197",
    "https://news.ycombinator.com/item?id=50896804",
    "https://news.ycombinator.com/item?id=50895419",
-   "https://news.ycombinator.com/item?id=50895210",
-   "https://news.ycombinator.com/item?id=50895017",
-   "https://news.ycombinator.com/item?id=50894458"
+   "https://news.ycombinator.com/item?id=50895210"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
@@ -1835,8 +1835,12 @@
    "https://openai.com/index/polimill"
   ],
   "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude&points=150": [
+   "https://news.ycombinator.com/item?id=51152038",
+   "https://news.ycombinator.com/item?id=51148557",
    "https://news.ycombinator.com/item?id=51147905",
    "https://news.ycombinator.com/item?id=51147543",
+   "https://news.ycombinator.com/item?id=51147014",
+   "https://news.ycombinator.com/item?id=51146328",
    "https://news.ycombinator.com/item?id=51141318",
    "https://news.ycombinator.com/item?id=51139415",
    "https://news.ycombinator.com/item?id=51139409",
