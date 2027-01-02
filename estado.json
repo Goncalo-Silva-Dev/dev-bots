@@ -99,17 +99,21 @@
    "https://www.reddit.com/r/FreeUdemyCoupons/new/t3_1ltujwu"
   ],
   "https://hnrss.org/frontpage?points=250": [
+   "https://news.ycombinator.com/item?id=51155532",
+   "https://news.ycombinator.com/item?id=51155182",
+   "https://news.ycombinator.com/item?id=51154827",
    "https://news.ycombinator.com/item?id=51150413",
    "https://news.ycombinator.com/item?id=51148915",
    "https://news.ycombinator.com/item?id=51148557",
    "https://news.ycombinator.com/item?id=51147917",
    "https://news.ycombinator.com/item?id=51147905",
    "https://news.ycombinator.com/item?id=51147014",
+   "https://news.ycombinator.com/item?id=51144190",
+   "https://news.ycombinator.com/item?id=51136885",
+   "https://news.ycombinator.com/item?id=51092557",
    "https://news.ycombinator.com/item?id=51146328",
    "https://news.ycombinator.com/item?id=51146184",
-   "https://news.ycombinator.com/item?id=51136885",
    "https://news.ycombinator.com/item?id=51147543",
-   "https://news.ycombinator.com/item?id=51144190",
    "https://news.ycombinator.com/item?id=51143406",
    "https://news.ycombinator.com/item?id=51137492",
    "https://news.ycombinator.com/item?id=51143884",
@@ -394,11 +398,7 @@
    "https://news.ycombinator.com/item?id=50909348",
    "https://news.ycombinator.com/item?id=50906571",
    "https://news.ycombinator.com/item?id=50903585",
-   "https://news.ycombinator.com/item?id=50899404",
-   "https://news.ycombinator.com/item?id=50897197",
-   "https://news.ycombinator.com/item?id=50896804",
-   "https://news.ycombinator.com/item?id=50895419",
-   "https://news.ycombinator.com/item?id=50895210"
+   "https://news.ycombinator.com/item?id=50899404"
   ],
   "https://feeds.arstechnica.com/arstechnica/index": [
    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
@@ -2060,6 +2060,11 @@
    "https://news.ycombinator.com/item?id=50388513"
   ],
   "https://pplware.sapo.pt/feed/": [
+   "https://pplware.sapo.pt/?p=1160949",
+   "https://pplware.sapo.pt/?p=1160607",
+   "https://pplware.sapo.pt/?p=1160901",
+   "https://pplware.sapo.pt/?p=1160915",
+   "https://pplware.sapo.pt/?p=1160934",
    "https://pplware.sapo.pt/?p=1160902",
    "https://pplware.sapo.pt/?p=1160881",
    "https://pplware.sapo.pt/?p=1160892",
@@ -2354,14 +2359,13 @@
    "https://pplware.sapo.pt/?p=1158782",
    "https://pplware.sapo.pt/?p=1158760",
    "https://pplware.sapo.pt/?p=1158746",
-   "https://pplware.sapo.pt/?p=1158732",
-   "https://pplware.sapo.pt/?p=1157971",
-   "https://pplware.sapo.pt/?p=1158753",
-   "https://pplware.sapo.pt/?p=1158728",
-   "https://pplware.sapo.pt/?p=1158750",
-   "https://pplware.sapo.pt/?p=1158725"
+   "https://pplware.sapo.pt/?p=1158732"
   ],
   "https://www.4gnews.pt/feed/": [
+   "https://4gnews.pt/as-apps-gratuitas-que-podem-a-mudar-o-dia-a-dia-dos-portugueses/",
+   "https://4gnews.pt/rog-xbox-ally-x20-review/",
+   "https://4gnews.pt/o-erro-que-quase-todos-cometem-quando-os-auriculares-apanham-agua-e-como-os-salvar/",
+   "https://4gnews.pt/eletricidade-falha-a-3-4-e-5-de-janeiro-em-portugal-ve-locais-e-horarios/",
    "https://4gnews.pt/as-series-da-netflix-que-mais-estamos-ansiosos-de-ver-em-janeiro-de-2027/",
    "https://4gnews.pt/apps-do-estado-que-poupam-filas-e-muitos-portugueses-ainda-nao-usam/",
    "https://4gnews.pt/os-25-melhores-jogos-gratis-para-ps4-e-ps5-em-2027/",
@@ -2657,11 +2661,7 @@
    "https://4gnews.pt/action-4-prendas-de-ultima-hora-por-menos-de-10-euros-que-parecem-custar-mais/",
    "https://4gnews.pt/ja-podes-personalizar-facilmente-o-teu-android-e-iphone-com-o-claude/",
    "https://4gnews.pt/vem-ai-uma-grande-mudanca-para-os-condutores-portugueses-em-2027/",
-   "https://4gnews.pt/robo-xiaomi-laser-preco-mais-baixo/",
-   "https://4gnews.pt/xiaomi-o-truque-do-novo-frigorifico-que-elimina-o-mau-cheiro-na-cozinha/",
-   "https://4gnews.pt/spotify-prepara-novas-funcionalidades-que-resolvem-um-problema-chato-da-aplicacao/",
-   "https://4gnews.pt/iphone-duo-com-rival-inesperado-novo-motorola-vai-chegar-potente-e-mais-barato/",
-   "https://4gnews.pt/google-mensagens-prepara-novidade-genial-que-vai-poupar-tempo-a-quem-envia-muitas-mensagens/"
+   "https://4gnews.pt/robo-xiaomi-laser-preco-mais-baixo/"
   ],
   "https://shifter.pt/feed/": [
    "https://shifter.pt/?p=217515",
@@ -2687,7 +2687,6 @@
   ]
  },
  "ordem_geral": [
-  20,
   12,
   29,
   26,
@@ -2706,7 +2705,7 @@
   17,
   24
  ],
- "ultima_dica_geral": "2027-01-01",
+ "ultima_dica_geral": "2027-01-02",
  "ordem_ai": [
   13,
   8,
